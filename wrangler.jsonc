@@ -1,0 +1,20 @@
+{
+  "main": ".open-next/worker.js",
+  "name": "outerbase-studio",
+  "compatibility_date": "2024-09-23",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 1
+  },
+  "kv_namespaces": [
+    {
+      "binding": "NEXT_CACHE_WORKERS_KV",
+      "id": "ae50a99c3cec466b848e7de878d4f7b8"
+    }
+  ]
+}
